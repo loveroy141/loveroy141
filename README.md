@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Love Roy, Best Laravel Developer</h1>
+<h1 align="center">Hi 👋, I'm Love Roy</h1>
 <h3 align="center">Full Stack Developer | Laravel & React Specialist</h3>
 
 <p align="center">
@@ -12,10 +12,6 @@
   <a href="https://github.com/loveroy141?tab=followers">
     <img alt="GitHub followers" src="https://img.shields.io/github/followers/loveroy141?color=green&logo=github">
   </a>
-</p>
-
-<p align="center">
-  <img src="https://github.com/mmphego/mmphego/raw/output/github-contribution-grid-snake.svg" alt="snake gif" />
 </p>
 
 ---
